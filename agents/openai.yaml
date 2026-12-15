@@ -1,0 +1,4 @@
+interface:
+  display_name: "舌尖上的「城市」- 弧度版"
+  short_description: "输入城市生成双语美食关键帧，选图排序并确认后输出弧度版宣传片"
+  default_prompt: "请用 $city-taste-arc 为成都制作一支弧度版美食宣传片，先给我选图和排序页面，确认后再出片。"
